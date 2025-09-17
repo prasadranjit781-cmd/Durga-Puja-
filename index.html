@@ -1,0 +1,281 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'fb91b011a59c43c9d579d36bdd229628',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/fb91b011a59c43c9d579d36bdd229628/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>दुर्गा पूजा की शुभकामनाएँ</title>
+    
+    <!-- Festive Google Font: Tiro Bangla -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- Fireworks.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.2/dist/index.umd.js"></script>
+    
+    <style>
+        /* Basic Reset and Responsive Box Sizing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            height: 100%;
+        }
+
+        body {
+            font-family: 'Tiro Bangla', serif;
+            text-align: center;
+            color: #333;
+            padding: 20px;
+            min-height: 100vh;
+            overflow-x: hidden;
+            overflow-y: auto;
+            
+            /* Animated Glowing Gradient Background */
+            background: linear-gradient(135deg, #ff6a00, #ee0979, #f7971e, #ff4b2b);
+            background-size: 400% 400%;
+            animation: animatedGradient 15s ease infinite;
+        }
+
+        @keyframes animatedGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Canvas for background fireworks */
+        #fireworks-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 20px auto;
+            background: linear-gradient(135deg, #fff8e1, #ffecb3);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(87, 43, 9, 0.3);
+            border: 3px solid #f9a825;
+            animation: fadeIn 1.5s ease-in-out;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            font-weight: bold;
+            background: linear-gradient(90deg, #d94b08, #ff6b6b, #c94a0a, #d94b08);
+            background-size: 200% auto;
+            color: #fff;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: textAnimate 4s linear infinite, glow 2.5s ease-in-out infinite;
+        }
+        
+        @keyframes glow {
+            0%, 100% { text-shadow: 0 0 5px #fff, 0 0 10px #ff9900, 0 0 15px #ff9900; }
+            50% { text-shadow: 0 0 10px #fff, 0 0 20px #ff6b6b, 0 0 30px #ff6b6b; }
+        }
+
+        @keyframes textAnimate {
+            to { background-position: 200% center; }
+        }
+        
+        .image-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 15px;
+            border: 4px solid #f9a825;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            display: block;
+        }
+        
+        #image-fireworks-canvas {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; border-radius: 15px;
+        }
+
+        .input-container p {
+            font-size: 1.3em; color: #555; margin-bottom: 10px;
+        }
+
+        input[type="text"] {
+            padding: 12px; width: 100%; border: 2px solid #ff9900; border-radius: 8px; font-size: 1.1em; font-family: 'Tiro Bangla', serif; margin-bottom: 15px; background-color: #fffaf0;
+        }
+
+        button {
+            padding: 12px 30px; background: linear-gradient(45deg, #ff6b6b, #f06595); color: white; border: none; border-radius: 8px; font-size: 1.2em; font-family: 'Tiro Bangla', serif; font-weight: bold; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        button:hover {
+            transform: translateY(-3px); box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+        }
+
+        #shareableLink {
+            margin-top: 20px; word-wrap: break-word; background-color: #fdf2e2; padding: 15px; border-radius: 8px; text-align: center; border: 1px dashed #e57373;
+        }
+        
+        a.whatsapp-button {
+            text-decoration: none;
+            background: #25D366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+        a.whatsapp-button:hover {
+            background: #128C7E;
+        }
+        a.whatsapp-button img {
+            width: 20px;
+            height: auto;
+            margin-right: 8px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Canvas for background fireworks -->
+    <canvas id="fireworks-canvas"></canvas>
+
+    <div class="container">
+        <h1 id="greeting">!! दुर्गा पूजा की शुभकामनाएँ !!</h1>
+        
+        <div class="image-wrapper">
+            <img src="Happydurgapuja.gif" alt="Happy Durga Puja Animation">
+            <canvas id="image-fireworks-canvas"></canvas>
+        </div>
+
+        <div class="input-container">
+            <p>अपना नाम लिखें और शुभकामनाएँ भेजें:</p>
+            <input type="text" id="nameInput" placeholder="यहाँ अपना नाम लिखें...">
+            <button onclick="generateLink()">लिंक बनाएँ और शेयर करें</button>
+        </div>
+        
+        <div id="shareableLink"></div>
+    </div>
+
+    <script>
+        // --- Background Fireworks Script WITH SOUND ENABLED ---
+        const bgCanvas = document.getElementById('fireworks-canvas');
+        if(bgCanvas) {
+            const fireworks = new Fireworks.default(bgCanvas, {
+                rocketsPoint: { min: 45, max: 55 },
+                hue: { min: 0, max: 360 },
+                delay: { min: 20, max: 40 },
+                speed: 2,
+                acceleration: 1.05,
+                friction: 0.97,
+                gravity: 1.5,
+                particles: 70,
+                flickering: 50,
+                intensity: 30,
+                traceSpeed: 3,
+                explosion: 6,
+                mouse: { click: true, move: false, max: 1 },
+                // --- SOUND OPTIONS ADDED HERE ---
+                sound: {
+                    enabled: true,
+                    files: [
+                        'https://fireworks.js.org/sounds/explosion0.mp3',
+                        'https://fireworks.js.org/sounds/explosion1.mp3',
+                        'https://fireworks.js.org/sounds/explosion2.mp3'
+                    ],
+                    volume: { min: 4, max: 8 }
+                }
+            });
+            fireworks.start();
+        }
+        
+        // --- Image Fireworks Script (sound is disabled here to avoid too much noise) ---
+        const imageCanvas = document.getElementById('image-fireworks-canvas');
+        if(imageCanvas) {
+            const imageFireworks = new Fireworks.default(imageCanvas, {
+                particles: 40,
+                intensity: 20,
+                sound: { enabled: false }
+            });
+            imageFireworks.start();
+        }
+
+        // --- Greeting and Link Generation Script ---
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('name');
+            if (senderName) {
+                document.getElementById('greeting').innerText = `${decodeURIComponent(senderName)} की तरफ से दुर्गा पूजा की हार्दिक शुभकामनाएँ!`;
+            }
+        };
+
+        function generateLink() {
+            const name = document.getElementById('nameInput').value;
+            const shareableLinkContainer = document.getElementById('shareableLink');
+            
+            if (name.trim() === "") {
+                shareableLinkContainer.innerHTML = "<p>कृपया अपना नाम ज़रूर लिखें।</p>";
+                return;
+            }
+
+            const baseUrl = window.location.href.split('?')[0];
+            const generatedUrl = `${baseUrl}?name=${encodeURIComponent(name)}`;
+            const plainTextMessage = `${name} ने आपको दुर्गा पूजा की हार्दिक शुभकामनाएँ भेजी हैं! ✨\n\nदेखने के लिए इस लिंक पर क्लिक करें:\n${generatedUrl}`;
+            const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(plainTextMessage)}`;
+
+            shareableLinkContainer.innerHTML = `
+                <p>इस लिंक को कॉपी करें या व्हाट्सएप पर शेयर करें:</p>
+                <a href="${whatsappUrl}" target="_blank" class="whatsapp-button" role="button">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1200px-WhatsApp.svg.png" alt="WhatsApp">
+                    WhatsApp पर शेयर करें
+                </a>
+            `;
+        }
+    </script>
+
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'fb91b011a59c43c9d579d36bdd229628',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/fb91b011a59c43c9d579d36bdd229628/invoke.js"></script>
